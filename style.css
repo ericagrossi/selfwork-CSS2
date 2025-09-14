@@ -1,0 +1,174 @@
+*{
+    font-family: Plus Jakarta sans, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serifS;
+}
+body{
+    background-color: #0b0c14;
+    color: white;
+}
+h5{
+    color: #ffed00;
+}
+.titoloblog{
+    font-size: 48px;
+    font-weight: bolder;
+    margin-top: 0%;
+}
+.titolosecondario{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #ffed00;
+    font-size: 14.8px;
+    margin: 0%;
+}
+.inserzionecontatti {
+    background-color: #ffed00;
+    height: 287.02px;
+    width: 1248px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+    display: flex;
+    justify-content:space-between;
+}
+#testo-inserzionecontatti{
+    width: 50%;
+    margin-left: 50px;
+}
+#img-inserzionecontatti{
+    width: 269.91px;
+    height: 320px;
+    margin-right: 50px;
+}
+.inserzionecontattitesto{
+    color: black;
+}
+.faiiltest{
+    background-color: #0b0c14;
+    color: white;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 40px;
+}
+nav{
+    height: 60px;
+    background-color: #0b0c14;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+}
+.lista-nav{
+    list-style-type: none;
+}
+.elemento-nav{
+    display: inline-block;
+    margin: 15px; 
+    font-weight: bold; 
+    padding: 10px; 
+    border-radius: 20px;
+}
+.elemento-nav:hover{
+    background-color: gray;
+}
+.anchor-nav{
+    text-decoration: none;
+    color: white;
+}
+.buttonscript{
+    text-decoration: none;
+    color: #0b0c14;
+    font-weight: bold;
+}
+#logo-aulab{
+    width: 108.65px;
+    height: 32px;
+}
+#button-nav{
+    padding: 10px 28px;
+    border-radius: 38px;
+    background-color: #ffed00;
+    color: black;
+}
+.buttonnav-text{
+    text-decoration: none;
+    color: #0b0c14;
+    font-weight: bold;
+}
+#button-nav:hover{
+    background-color: gray;
+    color: black;
+}
+header{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 10px;
+
+}
+main{
+    margin-left: 50px;
+}
+#home{
+    text-decoration: none;
+    color: white;
+}
+article{
+     width: 100%;
+    margin-right: 40px;
+    margin-bottom: 40px;
+}
+.immagine-articoli{
+    width: 100%;
+    border-radius: 20px;
+}
+.sezione-articoli{
+    display: flex;
+    justify-content: center;
+}
+#div-articoli{
+    margin-top: 20px;
+}
+.buttons{
+    width: 110px;
+    margin-left: calc(100% - 110px);
+    background-color: #0b0c14;
+    color: #0b0c14;
+}
+.buttonscript:hover{
+    color: #ffed00;
+}
+.raccoltetematiche{
+    background-image: url(./media/imgsfondoraccolte.webp);
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.articoli-raccolte{
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.immagine-raccolte{
+    width: 100%;
+}
+.text-raccolte{
+   margin-left: 20px;
+   margin-right: 40px;
+   display: flex;
+   flex-direction: column;
+   align-items: start;
+}
+.sottotitolo-raccolte{
+    margin-bottom: 0%;
+}
+.titolo-raccolte{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.p-raccolte{
+    margin-top: 0%;
+    margin-bottom: 50px;
+}
+#sottotitolo-sezione-raccolte{
+    color: #ffed00;
+}
